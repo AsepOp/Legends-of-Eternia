@@ -6,7 +6,7 @@
 ![Genre](https://img.shields.io/badge/Genre-Action%20Roguelite-orange)
 
 <p align="center">
-  <img src="assets/game_icon_192.png" alt="Legends of Eternia game icon" width="160">
+  <img src="Legends_of_Eternia_Source/assets/game_icon_192.png" alt="Legends of Eternia game icon" width="160">
 </p>
 
 **Choose your champion. Master your abilities. Survive the cursed wildwood.**
@@ -58,7 +58,7 @@ Legends of Eternia is a 2D top-down fantasy action roguelite developed using God
 | Inventory | I | No mobile bag button |
 | Pause | Esc | Pause button |
 
-Switch between Auto Shoot and Manual Aim in Settings. See the [Player Guide](PLAYER_GUIDE.md) for more gameplay instructions.
+Switch between Auto Shoot and Manual Aim in Settings. See the [Player Guide]([Player Guide](Legends_of_Eternia_Source/PLAYER_GUIDE.md)) for more gameplay instructions.
 
 ## 🛠️ Technologies Used
 
