@@ -58,7 +58,7 @@ Legends of Eternia is a 2D top-down fantasy action roguelite developed using God
 | Inventory | I | No mobile bag button |
 | Pause | Esc | Pause button |
 
-Switch between Auto Shoot and Manual Aim in Settings. See the [Player Guide]((Legends_of_Eternia_Source/PLAYER_GUIDE.md)) for more gameplay instructions.
+Switch between Auto Shoot and Manual Aim in Settings. See the [Player Guide](Legends_of_Eternia_Source/PLAYER_GUIDE.md) for more gameplay instructions.
 
 ## 🛠️ Technologies Used
 
